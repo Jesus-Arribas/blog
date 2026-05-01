@@ -12,3 +12,20 @@ theme = 'diary'
   priority = 0.5
 [params]
 subtitle = "Jesús' blog"
+enableGitalk = false
+enableGiscus = true
+# Please visit https://giscus.app/ to generate settings.
+[params.giscus]
+    data_repo="Jesus-Arribas/blog"
+    data_repo_id="R_kgDOSRf3-w"    
+    data_category="Announcements"
+    data_category_id="DIC_kwDOSRf3-84C8ITv"
+    data_mapping="pathname"
+    data_strict="0"
+    data_reactions_enabled="1"
+    data_emit_metadata="0"
+    data_input_position="bottom"
+    data_theme="preferred_color_scheme"
+    data_lang="es"
+    crossorigin="anonymous"
+
