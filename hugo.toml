@@ -5,5 +5,10 @@ title = "El Espejo Delta"
 copyright = "Jesús Arribas Gómez"
 theme = 'diary'
 
+# Generate sitemap in the public folder
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.5
 [params]
 subtitle = "Jesús' blog"
