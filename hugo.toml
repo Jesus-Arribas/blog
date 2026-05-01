@@ -60,3 +60,6 @@ weight = 3
 url = "/posts"
 name = "Archivo"
 weight = 1
+[[menu.main]]
+url = "/legal"
+name = "Aviso legal"
