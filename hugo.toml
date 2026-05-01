@@ -1,3 +1,9 @@
 baseURL = 'https://blog.arribas.dev/'
 DefaultContentLanguage = "es"
 languageCode = 'en-Es'
+title = "El Espejo Delta"
+copyright = "Jesús Arribas Gómez"
+theme = 'diary'
+
+[params]
+subtitle = "Jesús' blog"
