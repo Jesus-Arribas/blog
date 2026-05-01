@@ -1,0 +1,28 @@
+- id: last_mod_on
+  translation: 'Última modificación: {{ .Format "2-1-2006" }}'
+- id: format_date
+  translation: '{{ .Format "2-1-2006" }}'
+- id: format_date_tosec
+  translation: '{{ .Format "2-1-2006 15:04" }}'
+- id: next_link
+  translation: Siguiente
+- id: prev_link
+  translation: Anterior
+- id: no_newer_posts
+  translation: No hay más entradas nuevas
+- id: no_older_posts
+  translation: No hay más entradas antiguas
+- id: comments_disabled
+  translation: Los comentarios están desactivados
+- id: comments_activate_js
+  translation: Habilite JavaScript para ver los comentarios
+- id: hugo_theme
+  translation: Tema para Hugo
+- id: ported_from
+  translation: Basado en
+- id: by
+  translation: por
+- id: draft
+  translation: BORRADOR
+- id: toc_title
+  translation: Índice

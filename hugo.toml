@@ -1,0 +1,3 @@
+baseURL = 'https://blog.arribas.dev/'
+DefaultContentLanguage = "es"
+languageCode = 'en-Es'
