@@ -14,6 +14,10 @@ theme = 'diary'
 subtitle = "Jesús' blog"
 enableGitalk = false
 enableGiscus = true
+[taxonomies]
+   tag = "tags"
+   category = "categories"
+
 # Please visit https://giscus.app/ to generate settings.
 [params.giscus]
     data_repo="Jesus-Arribas/blog"
@@ -29,3 +33,15 @@ enableGiscus = true
     data_lang="es"
     crossorigin="anonymous"
 
+[[menu.main]]
+url = "/categories"
+name = "Categorías"
+weight = 2
+[[menu.main]]
+url = "/tags"
+name = "Etiquetas"
+weight = 3
+[[menu.main]]
+url = "/posts"
+name = "Archivo"
+weight = 1
